@@ -45,7 +45,7 @@ Materials include: CV (education background, academic ranking, list of papers/pr
   <li>[12/2026] FlowBridge is accepted by IEEE PacificVis 2027 (TVCG Track)!</li>
   <li>[09/2026] Bolin Zhao passed his PhD Qualifying Exam.
   <li>[09/2026] VQ-ANR receives Honorable Mention Award at IEEE VIS 2026!</li>
-  <li>[07/2026] Invited to Serve as Full Paper Program Committee Member at IEEE PacificVis (TVCG Track) 2027!</li>
+  <li>[07/2026] Invited to Serve as Full Paper Program Committee Member at IEEE PacificVis 2027 (TVCG Track)!</li>
   <li>[07/2026] Two papers are accepted by IEEE VIS 2026!</li>
   <li>[01/2026] Invited to Serve as Full Paper Program Committee Member at IEEE VIS 2026!</li>
   <li>[01/2026] One paper is accepted by IEEE VR!</li>
